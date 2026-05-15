@@ -1,0 +1,296 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Smooth Scroll */
+html{
+    scroll-behavior: smooth;
+}
+
+body{
+    font-family: 'Poppins', sans-serif;
+    background: #1f2937;
+}
+
+/* Navbar */
+nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    padding: 20px 50px;
+
+    background: #111827;
+
+    position: fixed;
+
+    top: 0;
+    left: 0;
+
+    width: 100%;
+
+    z-index: 1000;
+
+    border-bottom: 1px solid #374151;
+}
+
+/* Logo */
+.logo{
+    font-size: 25px;
+    font-weight: 600;
+
+    color: white;
+}
+
+/* Menu */
+nav ul{
+    display: flex;
+    gap: 30px;
+
+    list-style: none;
+}
+
+nav ul li a{
+    text-decoration: none;
+    color: white;
+
+    transition: 0.3s;
+}
+
+nav ul li a:hover{
+    color: #22c55e;
+}
+
+/* Semua Section */
+section{
+    min-height: 100vh;
+
+    padding: 120px 60px 60px;
+}
+
+/* Home */
+.home{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    gap: 80px;
+
+    background: #374151;
+}
+
+/* Gambar */
+.gambar{
+    display: flex;
+    justify-content: center;
+}
+
+.gambar img{
+    width: 300px;
+
+    background: white;
+
+    padding: 15px;
+
+    border-radius: 10px;
+
+    animation: naik 3s infinite;
+}
+
+/* Animasi */
+@keyframes naik{
+
+    0%{
+        transform: translateY(0);
+    }
+
+    50%{
+        transform: translateY(-15px);
+    }
+
+    100%{
+        transform: translateY(0);
+    }
+}
+
+/* Text */
+.text{
+    width: 500px;
+
+    color: white;
+}
+
+.text h1{
+    font-size: 70px;
+}
+
+.text h2{
+    font-size: 50px;
+
+    color: #9ca3af;
+}
+
+.text p{
+    margin-top: 20px;
+
+    font-size: 18px;
+}
+
+/* Button */
+.btn{
+    display: inline-block;
+
+    margin-top: 20px;
+
+    padding: 12px 25px;
+
+    background: #22c55e;
+    color: white;
+
+    text-decoration: none;
+
+    transition: 0.3s;
+}
+
+.btn:hover{
+    background: #16a34a;
+}
+
+/* Materi */
+.materi{
+    background: #1e293b;
+
+    text-align: center;
+
+    color: white;
+}
+
+.materi h1{
+    margin-bottom: 30px;
+
+    font-size: 40px;
+}
+
+.materi video{
+    width: 700px;
+
+    max-width: 100%;
+
+    border-radius: 12px;
+
+    border: 3px solid #60a5fa;
+
+    box-shadow:
+    0 0 10px rgba(96,165,250,0.5),
+    0 0 20px rgba(168,85,247,0.3);
+
+    margin-top: 20px;
+
+    background: #111827;
+
+    padding: 5px;
+}
+.materi p{
+    margin-top: 20px;
+
+    font-size: 18px;
+
+    line-height: 1.7;
+}
+
+/* Contact */
+.contact{
+    background: #374151;
+
+    text-align: center;
+
+    color: white;
+}
+
+.contact h1{
+    margin-bottom: 40px;
+
+    font-size: 40px;
+}
+
+/* Card */
+.card-box{
+    display: flex;
+    justify-content: center;
+
+    gap: 30px;
+
+    flex-wrap: wrap;
+}
+
+.card{
+    background: #111827;
+
+    padding: 30px;
+
+    width: 250px;
+
+    border-radius: 10px;
+
+    border: 1px solid #22c55e;
+
+    transition: 0.3s;
+}
+
+.card:hover{
+    transform: translateY(-10px);
+}
+
+.card h2{
+    margin-bottom: 15px;
+}
+
+.card p{
+    color: #22c55e;
+}
+
+/* Responsive */
+@media(max-width: 900px){
+
+    nav{
+        flex-direction: column;
+
+        gap: 15px;
+
+        padding: 20px;
+    }
+
+    .home{
+        flex-direction: column;
+
+        text-align: center;
+    }
+
+    .gambar img{
+        width: 230px;
+
+        margin-bottom: 30px;
+    }
+
+    .text{
+        width: 100%;
+    }
+
+    .text h1{
+        font-size: 50px;
+    }
+
+    .text h2{
+        font-size: 35px;
+    }
+
+    .card-box{
+        flex-direction: column;
+
+        align-items: center;
+    }
+
+}
+
